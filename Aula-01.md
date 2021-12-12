@@ -98,8 +98,8 @@ Para começar o hack, digitem "hackear()" no console (sem as aspas) e apertem en
 ![](https://user-images.githubusercontent.com/21227797/145713460-545052bd-088f-4fb4-905a-1802af50d6f4.jpeg)
 
 #### Materiais usados para esse 'hack'
-https://developer.mozilla.org/pt-BR/docs/Web/API/Document_Object_Model
-https://developer.mozilla.org/pt-BR/docs/Web/API/Document
-https://developer.mozilla.org/pt-BR/docs/Web/API/Node
-https://www.devmedia.com.br/trabalhando-com-dom-em-javascript/29039
-https://www.devmedia.com.br/javascript-dom-introducao-a-api/30161
+* https://developer.mozilla.org/pt-BR/docs/Web/API/Document_Object_Model
+* https://developer.mozilla.org/pt-BR/docs/Web/API/Document
+* https://developer.mozilla.org/pt-BR/docs/Web/API/Node
+* https://www.devmedia.com.br/trabalhando-com-dom-em-javascript/29039
+* https://www.devmedia.com.br/javascript-dom-introducao-a-api/30161
