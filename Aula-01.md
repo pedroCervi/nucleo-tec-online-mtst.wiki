@@ -1,5 +1,3 @@
-## Aula 01
-
 ### O que é programação?
 `Programação é o processo de criação de um conjunto de instruções que dizem ao computador como realizar uma tarefa. Programação pode ser feita usando uma variedade de "idiomas" do computador, tais como SQL, Java, Python e C++.`
 
