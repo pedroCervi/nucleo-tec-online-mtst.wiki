@@ -95,7 +95,7 @@ De qualquer forma, o que tudo isso tem a ver com programação? Que basicamente 
 Vimos então que a internet nada mais é do que um computador pedindo coisas (o 'cliente'), e um computador respondendo esses pedidos (o 'servidor'). No caso o cliente geralmente é o nosso computador, e o servidor é um computador mais poderoso em algum lugar do planeta. E, quando pedimos para esse servidor a página do google, o que ele manda de volta é a própria página, mas numa linguagem que nosso computador entende. Nesse caso a linguagem é o HTML, Hyper Text Markup Language, que em português significa basicamente um jeito de modificar textos para que um computador saiba como mostrar esses textos pra gente na tela. Vamos ver por dentro como isso funciona?
 
 ### Extra: Vamos ver um site por dentro?
-Nessa aula o Felipe mostrou como um site é um por dentro:
+Nessa aula o Felipe mostrou como um site é um por dentro. No lado esquerdo é o código HTML, e no lado direito é como mostra pra gente esse código depois que ele entende como as coisas devem ficar. Por exemplo: qual posição deve ficar um texto? Onde vai a imagem? Qual tamanho da imagem, qual tamanho da letra do texto? Tem algum botão que dá de clicar? Pra onde vai quando alguém clica? Tudo isso está nesse código HTML no lado esquerdo. E o resultado no lado direito! <br \>
 
 ![](https://user-images.githubusercontent.com/21227797/145714677-135bc7b5-c1b8-409d-b61b-d96fc73e16a3.jpeg)
 
@@ -105,8 +105,8 @@ Nessa aula o Felipe mostrou como um site é um por dentro:
 4. `<p>` usado para parágrafos, textos
 5. `<a>` usado principalmente para navegação nas páginas da internet, no exemplo da aula, navegamos para a página do instagram do núcleo ao clicar no botão
 
-Quer mexer nesse código? Acesse esse [site](https://stackblitz.com/edit/web-platform-8tm74g?file=index.html)
-No lado direito vão aparecer as alterações em tempo real, então vocês podem tentar alterar os textos, imagens e links da página a vontade tentem fazer alguma alteração e mandem um print aqui pra gente no grupo do whats!
+Achou complicado? Não se preocupe! Vamos ver todos esses códigos esquisitos juntos um a um, mas, se você quiser você pode já a começar a brincar com HTML. Acesse esse [site](https://stackblitz.com/edit/web-platform-8tm74g?file=index.html)
+No lado direito vão aparecer as alterações em tempo real, então você pode tentar alterar os textos, imagens e links da página a vontade. Tente fazer alguma alteração e mandem um print pra gente no grupo do whats!
 
 
 ### Vamos criar uma conta no Google?
