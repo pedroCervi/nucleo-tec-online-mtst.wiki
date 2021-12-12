@@ -20,15 +20,16 @@ Programar é basicamente resolver problemas. Se você gosta de quebra cabeças, 
 Trabalhar com programação significa aprender coisas novas todos os dias. Esse meio está mudando com frequencia o tempo todo. E uma pessoa programadora precisa estar atenta a essas mudanças. Então, quem gosta de novidades e testar coisas novas, vai gostar de programar
 
 ### Atividade para casa
-Agora vamos fazer um exercio. Imagine que vamo ensinar alguém a fazer alguma coisa. E para isso vamos escrever num papel todos os passos para fazer essa coisa.
+Agora vamos fazer um exercício. Imagine que vamos ensinar alguém a fazer alguma coisa. E para isso vamos escrever num papel todos os passos para fazer essa coisa.
 
-Por exemplo, para trocar uma lâmpada você deve:
+Por exemplo, para trocar uma lâmpada você deve fazer o seguinte:
 1. Desligue o interruptor
 2. Pegue um banco ou escada e posicione abaixo da lâmpada queimada
 3. Suba no banco
 4. Retire a lâmpada queimada
 5. Desça do banco
-...
+6. ...
+7. ...
 
 Perceba que você pode detalhar ao máximo esses passos. Agora é sua vez. Escreva numa folha de papel todas as instruções que você acha necessário para fazer uma dessas tarefas (escolha uma delas):
 
