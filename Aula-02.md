@@ -92,7 +92,7 @@ De qualquer forma, o que tudo isso tem a ver com programação? Que basicamente 
 
 ![](https://user-images.githubusercontent.com/21227797/145714683-b1c8ce64-3264-4f47-9802-fa855a49de21.jpeg)
 
-Vimos então que a internet nada mais é do que um computador pedindo coisas (o 'cliente'), e um computador respondendo esses pedidos (o 'servidor'). No caso o cliente geralmente é o nosso computador, e o servidor é um computador mais poderoso em algum lugar do planeta. E, quando pedimos para esse servidor a página do google, o que ele manda de volta é a própria página, mas numa linguagem que nosso computador entende. Nesse caso a linguagem é o HTML, Hyper Text Markup Language, que em português significa basicamente um jeito de modificar textos para que um computador saiba como mostrar esses textos pra gente na tela. Vamos ver por dentro?
+Vimos então que a internet nada mais é do que um computador pedindo coisas (o 'cliente'), e um computador respondendo esses pedidos (o 'servidor'). No caso o cliente geralmente é o nosso computador, e o servidor é um computador mais poderoso em algum lugar do planeta. E, quando pedimos para esse servidor a página do google, o que ele manda de volta é a própria página, mas numa linguagem que nosso computador entende. Nesse caso a linguagem é o HTML, Hyper Text Markup Language, que em português significa basicamente um jeito de modificar textos para que um computador saiba como mostrar esses textos pra gente na tela. Vamos ver por dentro como isso funciona?
 
 ### Extra: Vamos ver um site por dentro?
 Nessa aula o Felipe mostrou como um site é um por dentro:
