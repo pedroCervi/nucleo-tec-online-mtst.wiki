@@ -7,16 +7,16 @@ Em outras palavras programação é fazer com que o computador faça alguma cois
 Basicamente onde tem máquinas, deve existir programação. Por exemplo, se pergunte, um chuveiro tem programação? Que tal uma torradeira? E um carro? Tem programação? A resposta é que sim. Um chuveiro pode ter um ajuste de temperatura controlado por um programa, uma torradeira pode ter um jeito automático de ligar sozinha de manhã. Os carros hoje praticamente todos tem sistemas internos que vão desde a detecção de problemas (como no motor) ou medição dos níveis de água e combustível.
 
 ### Porque se meter em programação?
-* *Emprego e salário:*
+* **Emprego e salário:**
 Hoje o mercado de trabalho para programadores está bem aquecido. Salários iniciais (de estágio vão de 1500 a 3000 reais). Salários para uem tem mais de 5 anos de experiência podem passar de 7000 reais.
 
-* *Dia a dia:*
+* **Dia a dia:**
 Muita gente usa programação para criar programas para si. Por exemplo, um programa para registrar as contas do dia, uma horta automatizada (como do MTST), entre outras muitas coisas.
 
-* *Se divertir:*
+* **Se divertir:**
 Programar é basicamente resolver problemas. Se você gosta de quebra cabeças, palavras cruzadas e outros jogos que exigem raciocionio lógico, atenção e foco. Trabalhar com programação acaba se tornando uma atividade de lazer (mas nem sempre é claro rs).
 
-* *Aprender:*
+* **Aprender:**
 Trabalhar com programação significa aprender coisas novas todos os dias. Esse meio está mudando com frequencia o tempo todo. E uma pessoa programadora precisa estar atenta a essas mudanças. Então, quem gosta de novidades e testar coisas novas, vai gostar de programar
 
 ### Atividade para casa
