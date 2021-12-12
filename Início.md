@@ -4,6 +4,6 @@ Olá! Bem vindo a wiki do curso de programação online do núcleo de tecnologia
 Nosso primeiro módulo explorou conceitos básicos de programação e desenvolvimento web (HTML+CSS+Javascript)
 
 #### [Aula 01](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Aula-01)
-#### [Aula 02]()
+#### [Aula 02](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Aula-02)
 #### Aula 03
 #### Aula 04
