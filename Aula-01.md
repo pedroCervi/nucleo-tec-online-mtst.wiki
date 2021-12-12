@@ -37,7 +37,7 @@ Perceba que você pode detalhar ao máximo esses passos. Agora é sua vez. Escre
 * trocar um pneu
 * fazer uma jarra de café
 
-### Extra
+### Extra 'hack' do Google
 Nessa aula o Gustavo mostrou como 'hackear' o site da google. Você não precisa tentar fazer isso agora (é relativamente avançado). Mas se você quiser, o que ele fez foi o seguinte:
 
 #### Passo 1:
