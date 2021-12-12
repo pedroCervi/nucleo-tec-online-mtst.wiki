@@ -97,11 +97,11 @@ Nessa aula o Felipe mostrou como um site é um por dentro:
 
 ![](https://user-images.githubusercontent.com/21227797/145714677-135bc7b5-c1b8-409d-b61b-d96fc73e16a3.jpeg)
 
-01 - <img> - é usada para imagens, dentro de src fica o caminho da imagem que vai ser exibida
-02 - <h1> - títulos de nível 1
-03 - <h2> - títulos de nível 2
-04 - <p> - usado para parágrafos, textos
-05 - <a> - usado principalmente para navegação nas páginas da internet, no exemplo da aula, navegamos para a página do instagram do núcleo ao clicar no botão
+01 - `<img>` - é usada para imagens, dentro de src fica o caminho da imagem que vai ser exibida
+02 - `<h1>` - títulos de nível 1
+03 - `<h2>` - títulos de nível 2
+04 - `<p>` - usado para parágrafos, textos
+05 - `<a>` - usado principalmente para navegação nas páginas da internet, no exemplo da aula, navegamos para a página do instagram do núcleo ao clicar no botão
 
 Quer mexer nesse código? Acesse esse [site](https://stackblitz.com/edit/web-platform-8tm74g?file=index.html)
 No lado direito vão aparecer as alterações em tempo real, então vocês podem tentar alterar os textos, imagens e links da página a vontade tentem fazer alguma alteração e mandem um print aqui pra gente no grupo do whats!
