@@ -1,7 +1,7 @@
 Olá! Bem vindo a wiki do curso de programação online do núcleo de tecnologia do MTST.
 
 ## Módulo 1
-Nosso primeiro módulo explorou conceitos básicos de programação e desenvolvimento web (HTML+CSS+Javascript)
+Computador, internet e programação. Desenvolvimento web (HTML+CSS+Javascript)
 
 #### [Aula 01](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Aula-01)
 #### [Aula 02](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Aula-02)
@@ -9,7 +9,7 @@ Nosso primeiro módulo explorou conceitos básicos de programação e desenvolvi
 #### [Aula 04](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-01%5D--Aula-04)
 
 ## Módulo 2
-Fluxogramas, básico de javascript
+Fluxogramas, condicionais e loops. Javascript, interações, variáveis, comparadores. 
 
 #### [Aula 01](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-01)
 #### [Aula 02](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-02)
