@@ -1,5 +1,5 @@
 
-## Como criar um site
+## Como se preparar para começar um exercício javascript no Replit
 
 Esse guia ajuda você a criar preparar seu ambiente de desenvolvimento. Você vai conseguir com esse guia chegar no ponto em que você pode escrever código javascript. Depois de chegar até o fim dos passos, você pode apagar o `alert('Olá mundo')` e escrever o que você quiser de código javascript. Aí basta escrever e clicar em `Run`. A partir disso é um ciclo de clicar nesse botão, verificar se deu certo, fazer as correções e tentar de novo.
 
