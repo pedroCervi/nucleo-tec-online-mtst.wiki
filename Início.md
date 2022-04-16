@@ -5,8 +5,8 @@ Nosso primeiro módulo explorou conceitos básicos de programação e desenvolvi
 
 #### [Aula 01](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Aula-01)
 #### [Aula 02](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Aula-02)
-#### Aula 03
-#### Aula 04
+#### [Aula 03](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-01%5D--Aula-03)
+#### [Aula 04](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-01%5D--Aula-04)
 
 ## Módulo 2
 Fluxogramas, básico de javascript
