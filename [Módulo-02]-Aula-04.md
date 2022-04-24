@@ -10,6 +10,11 @@
     <td>Exemplo</td>
   </tr>
   <tr>
+    <td> // </td>
+    <td>Usado quano queremos escrver um comentário, tudo que vem depois do // o JS interpreta como não sendo código</td>
+    <td>let fruta = 'banana' // Aqui temos uma variável fruta recebendo o valor 'banana'</td>
+  </tr>
+  <tr>
     <td> = </td>
     <td>Usado para atribuir um valor numa váriavel</td>
     <td>let fruta = 'banana'</td>
