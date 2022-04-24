@@ -1,7 +1,7 @@
 Olá! Esta é a wiki do curso de programação online do núcleo de tecnologia do MTST.
 
 ## Módulo 1
-Computador, internet e programação. Desenvolvimento web HTML
+Computadores, internet e programação. Desenvolvimento web HTML.
 
 #### [Aula 01](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Aula-01)
 #### [Aula 02](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Aula-02)
