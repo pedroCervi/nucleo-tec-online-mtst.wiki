@@ -232,4 +232,4 @@ Uma chamada de função sempre tem esse formato: `nomeDeFuncao(argumentos)`. Aqu
 
 ## Exercícios
 
-[exercicios mod2-aula4]()
+[exercicios mod2-aula4](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Exerc%C3%ADcios-Resolvidos-aula-4---m%C3%B3dulo-2)
