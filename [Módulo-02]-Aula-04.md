@@ -225,6 +225,11 @@ Uma chamada de função sempre tem esse formato: `nomeDeFuncao(argumentos)`. Aqu
 </table>
 
 
+## Slides da Aula
+
+
+[Introdução a Lógica de Programação - Módulo 2 - Aula 4.pdf](https://github.com/pedroCervi/nucleo-tec-online-mtst/files/8549988/Introducao.a.Logica.de.Programacao.-.Modulo.2.-.Aula.4.pdf)
+
 
 ## Exercícios
 
