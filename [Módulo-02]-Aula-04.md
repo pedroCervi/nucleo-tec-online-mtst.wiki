@@ -1,4 +1,4 @@
-## Revisão interações no js
+## Introdução ao Javascript
 
 #### Palavras chave e seus significados
 
@@ -235,6 +235,6 @@ Uma chamada de função sempre tem esse formato: `nomeDeFuncao(argumentos)`. Aqu
 
 
 
-## Apresentar exercicio 
+## Exercícios
 
-(aquele de 00 a 05)
+[exercicios mod2-aula4]()
