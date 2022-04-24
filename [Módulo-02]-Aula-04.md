@@ -2,13 +2,70 @@
 
 #### Palavras chave e seus significados
 
-Argumento
-Chamada
-Inicialização
-Retorno
-Tipo
-Variável
-Valor
+Na programação as palavras que usamos para nos comunicar e nas aulas assumem significados mais específicos. Abaixo segue uma lista das palavras mais comuns que usamos no dia a dia das aulas e seus significados.
+
+<table>
+  <tr>
+    <td>Palavra</td>
+    <td>Significado</td>
+  </tr>
+  <tr>
+    <td>Argumento</td>
+    <td>É o que passamos dentro dos parentesis de funções, por exemplo, na chamada da função <code>alert('Olá, galera!')</code>, a string 'Olá galera' é o argumento.</td>
+  </tr>
+  <tr>
+    <td>Chamada</td>
+    <td>É o que dizemos quando queremos que o computador execute uma função ou uma variável. 'Chamar' significa basicamente escrever o código e esperar que o computador responda com alguma coisa. Por exemplo, se eu chamar a função <code>alert('Olá, galera!')</code>, eu espero que o computador me mostre uma caixinha no navegador com o texto 'Olá, galera!' dentro. Se eu tenho uma váriavel de nome <code>clima</code> com valor 'nublado', eu posso chamar essa variável e esperar que o computador retorne o texto 'nublado'.</td>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>É uma interação entre o código e o computador onde ele recebe alguma coisa (os argumentos) e retorna um resultado. Esses argumentos e resultados podem ser qualquer coisa desde que o computador conheça a definição da função. Hoje usamos três funções somnte: <code>alert()</code>, <code>prompt()</code> e <code>typeof()</code>. Mas logo vamos conhecer muitas outras e até escrever as nossas pŕoprias funções!</td>
+  </tr>
+  <tr>
+    <td>Inicialização</td>
+    <td>É a palavra que usamos quando nos referimos ao processo de criação de uma nova variável. 'Criar' uma variável ou 'inicializar' uma variável significam basicamente a mesma coisa.</td>
+  </tr>
+  <tr>
+    <td>Retorno</td>
+    <td>É o que esperamos quando chamamos uma váriavel ou uma função. O computador deve nos 'retornar' algum valor, ou algum erro caso ele não conheça a operação que estamos fazendo.</td>
+  </tr>
+  <tr>
+    <td>Tipo</td>
+    <td>Variáveis no Javascript tem 'tipos'. Os tipos que estamos trabalhando são <code>boolean</code> (Booleano - verdadeiro ou falso), <code>number</code> (número) e <code>string</code> ('fio', ou texto). Dependendo do que queremos fazer temos que respeitar os tipos, por exemplo, não é possivel, somar um <code>number</code> e um <code>boolen</code>.</td>
+  </tr>
+  <tr>
+    <td>Variável</td>
+    <td>Uma variável é onde guardamos um valor, ou como fazemos para o computador lembrar de certas coisas para poer usar depois.</td>
+  </tr>
+  <tr>
+    <td>Valor</td>
+    <td>Valor é o que guardamos dentro de uma variável, Por exemplo na seguinte variável: <code>let textoDeSaudacao = 'Bem vindo ao meu site!'</code>. O texto 'Bem vindo ao meu site!' é o valor da variável <code>textoDeSaudacao</code>.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+#### Tipos
+
+Pergunta o tipo de algo no Javascript é a mesma coisa que perguntar o que esse algo é. Por exemplo, se eu uiser saber o tipo do número 4, o javascript me dirá que ele é um <code>number</code>, um número. Se eu perguntar o tipo de um texto como 'oi eu sou um texto', ele me dirá que isso é uma <code>string</code> um 'fio'. Podemos usar a função <code>typeof()</code> para saber o tipo de qualquer coisa ('typeof', significa em inglês 'tipo do'). Basta passarmos dentro dos parentesis a coisa que gostaríamos de saber o tipo, por exemplo: <code>typeof(88)</code> vai retornar <code>number</number>, um número. Saber os tipos das coisas ajuda muito a escrevermos nossos programas.
+
+<table>
+  <tr>
+    <td>number</td>
+    <td>Um número qualquer. Lembre-se quando usamos aspas um número deixa de ser um número e vira uma string</td>
+  </tr>
+  <tr>
+    <td>string</td>
+    <td>Em inglês 'string' significa literalmente 'fio'. Para gente basta entender que string é uma palavra ou um conjunto de palavras formando um texto. Geralmente usamos aspas simples <code>''</code> para definir o começo e o fim de um texto, frase ou palavra. Mas podemos também usar <code>""</code>, aspas duplas</td>
+  </tr>
+  <tr>
+    <td>boolean</td>
+    <td>Boolean é uma referência ao inventor dessa tecnologia [George Boole](https://pt.wikipedia.org/wiki/George_Boole). Para gente basta saber por enquanto que um booleano sempre vai ser <code>true</code> (verdadeiro), ou <code>false</code> (falso). Na computação <code>true</code> e <code>false</code> são informações que usamos para definir a forma como vamos dar sequencia em programas, ou tomar decisões.</td>
+  </tr>
+</table>
+
 
 let
 false
@@ -72,6 +129,7 @@ Uma chamada de função sempre tem esse formato: `nomeDeFuncao(argumentos)`. Aqu
 
 
 #### Símbolos
+
 <table>
   <tr>
     <td>Símbolo</td>
@@ -112,6 +170,7 @@ Uma chamada de função sempre tem esse formato: `nomeDeFuncao(argumentos)`. Aqu
 
 
 #### Símbolos para comparações
+
 <table>
   <tr>
     <td>Símbolo</td>
@@ -152,6 +211,7 @@ Uma chamada de função sempre tem esse formato: `nomeDeFuncao(argumentos)`. Aqu
 
 
 #### Símbolos lógicos
+
 <table>
   <tr>
     <td>Símbolo</td>
@@ -174,9 +234,7 @@ Uma chamada de função sempre tem esse formato: `nomeDeFuncao(argumentos)`. Aqu
 </table>
 
 
-## Váriaveis e tipos
-(number, string, booleano)
-
 
 ## Apresentar exercicio 
+
 (aquele de 00 a 05)
