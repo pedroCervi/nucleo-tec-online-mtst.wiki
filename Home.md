@@ -24,3 +24,4 @@ Fluxogramas, condicionais e loops. Javascript, interações, variáveis, compara
 
 ## Replit e exercícios
 #### [Como usar o Replit](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Como-usar-o-Replit)
+#### [Exercícios aula 4 - módulo 2](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/Exerc%C3%ADcios-Resolvidos-aula-4---m%C3%B3dulo-2)
