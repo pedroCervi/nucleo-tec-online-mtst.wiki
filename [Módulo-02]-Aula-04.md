@@ -67,11 +67,6 @@ Pergunta o tipo de algo no Javascript é a mesma coisa que perguntar o que esse 
 </table>
 
 
-let
-false
-true
-
-
 #### Variáveis
 
 Um computador lembra de coisas quando dizemos para ele guardar essa 'coisa' numa variável. Uma variável sempre precisa ser inicializada (usando `let`) e depois pode ser modificada da forma que queremos. Uma inicialização de variável sempre é assim: `let umaVariavel`. A palavra `let` no começo da inicialização é uma palavra reservada do Javascript que significa em português 'deixe'. Podemos inicializar uma variável já com um valor, por exemplo: `let minhaIdade = 35`. Aqui estamos 'dizendo' pro computador para ele lembrar da minha idade sempre que eu usar a variável `minhaIdade`. Aqui podemos ler também dessa forma:<br/>
