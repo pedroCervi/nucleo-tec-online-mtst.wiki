@@ -1,4 +1,4 @@
-Olá! Bem vindo a wiki do curso de programação online do núcleo de tecnologia do MTST.
+Olá! Esta é a wiki do curso de programação online do núcleo de tecnologia do MTST.
 
 ## Módulo 1
 Computador, internet e programação. Desenvolvimento web HTML
