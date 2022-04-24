@@ -34,16 +34,12 @@ Na programação as palavras que usamos para nos comunicar e nas aulas assumem s
     <td>Variáveis no Javascript tem 'tipos'. Os tipos que estamos trabalhando são <code>boolean</code> (Booleano - verdadeiro ou falso), <code>number</code> (número) e <code>string</code> ('fio', ou texto). Dependendo do que queremos fazer temos que respeitar os tipos, por exemplo, não é possivel, somar um <code>number</code> e um <code>boolen</code>.</td>
   </tr>
   <tr>
-    <td>Variável</td>
-    <td>Uma variável é onde guardamos um valor, ou como fazemos para o computador lembrar de certas coisas para poer usar depois.</td>
-  </tr>
-  <tr>
     <td>Valor</td>
     <td>Valor é o que guardamos dentro de uma variável, Por exemplo na seguinte variável: <code>let textoDeSaudacao = 'Bem vindo ao meu site!'</code>. O texto 'Bem vindo ao meu site!' é o valor da variável <code>textoDeSaudacao</code>.</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>Variável</td>
+    <td>Uma variável é onde guardamos um valor, ou como fazemos para o computador lembrar de certas coisas para poer usar depois.</td>
   </tr>
 </table>
 
